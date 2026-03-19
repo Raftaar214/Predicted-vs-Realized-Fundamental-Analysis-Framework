@@ -1,0 +1,51 @@
+[project]
+name = "predicted-vs-realized-fundamental-analysis"
+version = "1.0.0"
+description = "A framework for analyzing predicted vs realized fundamental metrics using prediction intervals"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [
+    {name = "Raftaar214", email = "raftaar214@example.com"}
+]
+keywords = ["financial-analysis", "prediction-intervals", "fundamental-analysis", "statistics"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Financial and Insurance Industry",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering",
+    "Topic :: Office/Business :: Financial",
+]
+requires-python = ">=3.8"
+dependencies = [
+    "yfinance>=0.2.28",
+    "scipy>=1.10.0",
+    "matplotlib>=3.7.0",
+    "seaborn>=0.12.0",
+    "pandas>=1.5.0",
+    "numpy>=1.24.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "jupyter>=1.0.0",
+    "nbconvert>=7.0.0",
+    "pytest>=7.0.0",
+    "pytest-cov>=4.0.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Raftaar214/Predicted-vs-Realized-Fundamental-Analysis-Framework"
+"Bug Tracker" = "https://github.com/Raftaar214/Predicted-vs-Realized-Fundamental-Analysis-Framework/issues"
+Documentation = "https://github.com/Raftaar214/Predicted-vs-Realized-Fundamental-Analysis-Framework/blob/main/README.md"
+Repository = "https://github.com/Raftaar214/Predicted-vs-Realized-Fundamental-Analysis-Framework.git"
+
+[build-system]
+requires = ["setuptools>=45", "wheel"]
+build-backend = "setuptools.build_meta"

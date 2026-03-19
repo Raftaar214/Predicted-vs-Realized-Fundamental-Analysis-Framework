@@ -1,0 +1,11 @@
+include README.md
+include LICENSE
+include CONTRIBUTING.md
+include CHANGELOG.md
+include QUICKSTART.md
+include requirements.txt
+include config.ini
+recursive-include . *.ipynb
+recursive-exclude . __pycache__
+recursive-exclude . *.pyc
+recursive-exclude . .git

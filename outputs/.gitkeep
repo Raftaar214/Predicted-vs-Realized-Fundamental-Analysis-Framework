@@ -1,0 +1,8 @@
+# Outputs directory for generated visualizations and results
+
+This directory will contain:
+- Band charts (band_*.png)
+- Z-score heatmap (zscore_heatmap.png)
+- Status summary (status_summary.png)
+- Distribution analysis (z_distribution.png)
+- Exported data files (*.csv)
